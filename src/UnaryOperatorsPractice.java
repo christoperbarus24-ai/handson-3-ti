@@ -27,7 +27,7 @@ public class UnaryOperatorsPractice {
         System.out.println("Post-decrement (counter--): " + (counter--));
 
         // ===== PERILAKU PRE vs POST INCREMENT =====
-        System.out.println("\\n=== PERILAKU PRE vs POST INCREMENT ===");
+        System.out.println("\n=== PERILAKU PRE vs POST INCREMENT ===");
 
         // Latihan 2: Pahami perbedaan antara pre dan post increment
         // - Buat dua variabel: a = 10, b = 10
@@ -51,7 +51,7 @@ public class UnaryOperatorsPractice {
         // Post-increment (b++) menggunakan nilai lama dulu baru ditingkatkan.
 
         // ===== PERILAKU PRE vs POST DECREMENT =====
-        System.out.println("\\n=== PERILAKU PRE vs POST DECREMENT ===");
+        System.out.println("\n=== PERILAKU PRE vs POST DECREMENT ===");
 
         // Latihan 3: Pahami perbedaan antara pre dan post decrement
         // - Buat dua variabel: x = 8, y = 8
@@ -71,7 +71,7 @@ public class UnaryOperatorsPractice {
         // Post-decrement menggunakan nilai lama dulu, baru diturunkan.
 
         // ===== UNARY PLUS DAN MINUS =====
-        System.out.println("\\n=== UNARY PLUS DAN MINUS ===");
+        System.out.println("\n=== UNARY PLUS DAN MINUS ===");
 
         // Latihan 4: Berlatih operator unary plus dan minus
         // - Buat variabel integer positif 'positive' dengan nilai 42
@@ -94,153 +94,70 @@ public class UnaryOperatorsPractice {
 
 
         // ===== OPERATOR BOOLEAN NOT =====
-        System.out.println("\\n=== OPERATOR BOOLEAN NOT ===");
+        System.out.println("\n=== OPERATOR BOOLEAN NOT ===");
 
         // Latihan 5: Berlatih operator boolean NOT
         // - Buat variabel boolean 'isReady' dengan nilai true
+        boolean isReady = true;
 
         // - Buat boolean lain 'isNotReady' menggunakan operator NOT (!) pada isReady
+        boolean isNotReady = !isReady;
 
         // - Print kedua variabel
-
-        // - Buat ekspresi boolean yang mengecek apakah suatu angka TIDAK sama dengan nol
-        // Gunakan angka apapun dan print hasilnya
-
-        // - Rangkai beberapa operator NOT: buat variabel dengan !!isReady dan amati hasilnya
-
-        // ===== APLIKASI PRAKTIS =====
-        System.out.println("\\n=== APLIKASI PRAKTIS ===");
-
-        // Latihan 6: Gunakan unary operators dalam skenario praktis
-        // - Buat variabel 'attempts' dimulai dari 0
-
-        // - Simulasikan tiga percobaan login yang gagal dengan increment 'attempts' setiap kali
-        // Print "Attempt: " + attempts setelah setiap increment
-
-        // - Buat variabel 'lives' dimulai dari 3
-
-        // - Simulasikan kehilangan nyawa dalam game dengan decrement 'lives'
-        // Print "Lives remaining: " + lives setelah setiap decrement
-
-        // Latihan 7: Loop counters dengan increment/decrement
-        // - Gunakan while loop yang berjalan 5 kali menggunakan post-increment
-        // Buat variabel 'i' dimulai dari 1, kondisi: i <= 5, increment: i++
-        // Print loop counter setiap iterasi
-
-        // - Gunakan while loop yang menghitung mundur dari 3 ke 1 menggunakan post-decrement
-        // Buat variabel 'countdown' dimulai dari 3, kondisi: countdown > 0, decrement: countdown--
-        // Print "Countdown: " + countdown setiap iterasi
-
-        // ===== SKENARIO MENANTANG =====
-        System.out.println("\\n=== SKENARIO MENANTANG ===");
-
-        // Latihan 8: Skenario increment/decrement kompleks
-        // - Buat variabel 'value' dengan nilai awal 5
-
-        // - Hitung dan simpan hasil dari: value++ + ++value
-        // Print kedua hasil dan nilai akhir dari 'value'
-
-        // - Reset value ke 5, lalu hitung: --value + value--
-        // Print kedua hasil dan nilai akhir dari 'value'
-
-        // - Prediksi hasilnya sebelum menjalankan dan tambahkan komentar dengan prediksi Anda
-
-        // Latihan 9: Increment/Decrement dengan pemanggilan method
-        // - Buat variabel 'score' dengan nilai 10
-
-        // - Print hasil dari Math.max(++score, 12)
-        // Kemudian print nilai score saat ini
-
-        // - Reset score ke 10, lalu print hasil dari Math.max(score++, 12)
-        // Kemudian print nilai score saat ini
-
-        // - Komentari perbedaan perilaku yang Anda amati
-    }
-}
-
-
-        // Latihan 1
-
-        // ===== PERILAKU PRE vs POST INCREMENT =====
-        System.out.println("\n=== PERILAKU PRE vs POST INCREMENT ===");
-
-        int a = 10, b = 10;
-        int result1 = ++a; // a = 11, result1 = 11
-        System.out.println("a: " + a + ", result1: " + result1);
-
-        int result2 = b++; // result2 = 10, b = 11
-        System.out.println("b: " + b + ", result2: " + result2);
-
-        // Perbedaan:
-        // Pre-increment (++a) menaikkan nilai terlebih dahulu baru digunakan.
-        // Post-increment (b++) menggunakan nilai lama dulu baru ditingkatkan.
-
-        // ===== PERILAKU PRE vs POST DECREMENT =====
-        System.out.println("\n=== PERILAKU PRE vs POST DECREMENT ===");
-
-        int x = 8, y = 8;
-        System.out.println("Pre-decrement (--x): " + (--x)); // x=7
-        System.out.println("Nilai x sekarang: " + x);
-
-        System.out.println("Post-decrement (y--): " + (y--)); // cetak 8 dulu
-        System.out.println("Nilai y sekarang: " + y); // y=7
-
-        // Pre-decrement langsung menurunkan nilai sebelum dipakai.
-        // Post-decrement menggunakan nilai lama dulu, baru diturunkan.
-
-        // ===== UNARY PLUS DAN MINUS =====
-        System.out.println("\n=== UNARY PLUS DAN MINUS ===");
-
-        int positive = 42;
-        int negative = -positive;
-        int backToPositive = -negative;
-        int unchanged = +positive;
-
-        System.out.println("positive: " + positive);
-        System.out.println("negative: " + negative);
-        System.out.println("backToPositive: " + backToPositive);
-        System.out.println("unchanged (+positive): " + unchanged);
-
-        // ===== OPERATOR BOOLEAN NOT =====
-        System.out.println("\n=== OPERATOR BOOLEAN NOT ===");
-
-        boolean isReady = true;
-        boolean isNotReady = !isReady;
         System.out.println("isReady: " + isReady);
         System.out.println("isNotReady: " + isNotReady);
 
+        // Gunakan angka apapun dan print hasilnya
+        // - Buat ekspresi boolean yang mengecek apakah suatu angka TIDAK sama dengan nol
         int number = 7;
-        System.out.println("Apakah number != 0? " + (number != 0));
+        boolean isNotZero = (number != 0);
+        System.out.println("Apakah " + number + " TIDAK sama dengan 0? " + isNotZero);
 
+        // - Rangkai beberapa operator NOT: buat variabel dengan !!isReady dan amati hasilnya
         boolean doubleNot = !!isReady;
         System.out.println("!!isReady: " + doubleNot);
 
         // ===== APLIKASI PRAKTIS =====
         System.out.println("\n=== APLIKASI PRAKTIS ===");
 
+        // Latihan 6: Gunakan unary operators dalam skenario praktis
+        // - Buat variabel 'attempts' dimulai dari 0
         int attempts = 0;
         attempts++;
+
+        // - Simulasikan tiga percobaan login yang gagal dengan increment 'attempts' setiap kali
+        // Print "Attempt: " + attempts setelah setiap increment
         System.out.println("Attempt: " + attempts);
         attempts++;
         System.out.println("Attempt: " + attempts);
         attempts++;
         System.out.println("Attempt: " + attempts);
 
+        // - Buat variabel 'lives' dimulai dari 3
         int lives = 3;
         lives--;
+
+        // - Simulasikan kehilangan nyawa dalam game dengan decrement 'lives'
+        // Print "Lives remaining: " + lives setelah setiap decrement
         System.out.println("Lives remaining: " + lives);
         lives--;
         System.out.println("Lives remaining: " + lives);
         lives--;
         System.out.println("Lives remaining: " + lives);
 
-        // Latihan 7
+        // Latihan 7: Loop counters dengan increment/decrement
+        // - Gunakan while loop yang berjalan 5 kali menggunakan post-increment
+        // Buat variabel 'i' dimulai dari 1, kondisi: i <= 5, increment: i++
+        // Print loop counter setiap iterasi
         int i = 1;
         while (i <= 5) {
             System.out.println("Loop i: " + i);
             i++;
         }
 
+        // - Gunakan while loop yang menghitung mundur dari 3 ke 1 menggunakan post-decrement
+        // Buat variabel 'countdown' dimulai dari 3, kondisi: countdown > 0, decrement: countdown--
+        // Print "Countdown: " + countdown setiap iterasi
         int countdown = 3;
         while (countdown > 0) {
             System.out.println("Countdown: " + countdown);
@@ -250,32 +167,50 @@ public class UnaryOperatorsPractice {
         // ===== SKENARIO MENANTANG =====
         System.out.println("\n=== SKENARIO MENANTANG ===");
 
+        // Latihan 8: Skenario increment/decrement kompleks
+        // - Buat variabel 'value' dengan nilai awal 5
         int value = 5;
+
+        // - Hitung dan simpan hasil dari: value++ + ++value
         int hasil1 = value++ + ++value;
+
+        // Print kedua hasil dan nilai akhir dari 'value'
         System.out.println("Hasil (value++ + ++value): " + hasil1);
         System.out.println("Nilai akhir value: " + value);
 
+        // - Reset value ke 5, lalu hitung: --value + value--
         value = 5;
         int hasil2 = --value + value--;
+
+        // Print kedua hasil dan nilai akhir dari 'value'
         System.out.println("Hasil (--value + value--): " + hasil2);
         System.out.println("Nilai akhir value: " + value);
 
-        // Prediksi:
+        // - Prediksi hasilnya sebelum menjalankan dan tambahkan komentar dengan prediksi Anda
         // value++ + ++value -> (5 + 7) = 12, value akhir = 7
         // --value + value-- -> (4 + 4) = 8, value akhir = 3
 
-        // Latihan 9
+        // Latihan 9: Increment/Decrement dengan pemanggilan method
+        // - Buat variabel 'score' dengan nilai 10
         int score = 10;
+
+        // - Print hasil dari Math.max(++score, 12)
         System.out.println("Math.max(++score, 12): " + Math.max(++score, 12));
+
+        // Kemudian print nilai score saat ini
         System.out.println("Score sekarang: " + score);
 
+        // - Reset score ke 10, lalu print hasil dari Math.max(score++, 12)
         score = 10;
         System.out.println("Math.max(score++, 12): " + Math.max(score++, 12));
+
+        // Kemudian print nilai score saat ini
         System.out.println("Score sekarang: " + score);
 
-        // Perbedaan:
+        // - Komentari perbedaan perilaku yang Anda amati
         // ++score menaikkan nilai sebelum dibandingkan.
         // score++ membandingkan nilai lama dulu, baru dinaikkan setelah dipakai.
     }
 }
+
 

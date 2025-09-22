@@ -39,7 +39,7 @@ public class MathOperationsPractice {
 
 
         // ===== PEMBAGIAN INTEGER VS FLOATING-POINT =====
-        System.out.println("\\n=== PEMBAGIAN INTEGER VS FLOATING-POINT ===");
+        System.out.println("\n=== PEMBAGIAN INTEGER VS FLOATING-POINT ===");
 
         // Latihan 2: Jelajahi berbagai jenis pembagian
         // - Lakukan pembagian integer: 17 / 5 dan simpan hasilnya
@@ -56,7 +56,7 @@ public class MathOperationsPractice {
         System.out.println("(double) 17 / 5 (casting) = " + floatDivB);
 
         // ===== KALKULASI PRAKTIS =====
-        System.out.println("\\n=== KALKULASI PRAKTIS ===");
+        System.out.println("\n=== KALKULASI PRAKTIS ===");
 
         // Latihan 3: Selesaikan masalah dunia nyata menggunakan operator aritmatika
         // - Hitung luas persegi panjang dengan panjang 12.5 dan lebar 8.3
@@ -91,7 +91,7 @@ public class MathOperationsPractice {
         System.out.println("50 hari = " + minggu + " minggu dan " + sisaHari + " hari");
 
         // ===== KALKULASI KOMPLEKS =====
-        System.out.println("\\n=== KALKULASI KOMPLEKS ===");
+        System.out.println("\n=== KALKULASI KOMPLEKS ===");
 
         // Latihan 4: Berlatih ekspresi matematika yang kompleks
         // - Hitung jarak menggunakan rumus: jarak = kecepatan * waktu
@@ -114,7 +114,7 @@ public class MathOperationsPractice {
         double rataRata = (nilaiUjian1 + nilaiUjian2 + nilaiUjian3 + nilaiUjian4 + nilaiUjian5) / 5.0;
 
         // - Print semua hasil dengan format yang proper (pertimbangkan menggunakan String.format())
-        System.out.println("Jarak tempuh = " + jarak + " km");
+        System.out.println(String.format("Jarak tempuh = " + jarak + " km"));
         System.out.println(String.format("Jumlah akhir (bunga majemuk, %.0f dgn bunga %.0f%% selama %d tahun) = %.2f", pokok, sukuBunga * 100, tahun, jumlah));
         System.out.println(String.format("Rata-rata nilai ujian = %.2f", rataRata));
 
